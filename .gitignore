@@ -1,0 +1,15 @@
+# Simulink generated files
+slprj/
+*.slxc
+*.slx.autosave
+*.mex*
+sldemo_*
+__pycache__/
+
+# MATLAB generated
+*.m~
+*.asv
+
+# OS files
+Thumbs.db
+.DS_Store
